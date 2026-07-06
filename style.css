@@ -1,0 +1,42 @@
+body {
+    background-color: pink;
+}
+    .fact-card {
+        background-color: midnightblue;
+        color: white;
+    }
+
+.star {
+   animation: twinkle 1s infinite alternate;
+   width:50px;
+   height:50px;
+   border-radius:50%;
+   text-align :center;
+}
+
+@keyframes twinkle {
+    from {background-color: red;}
+    to {background-color: blue;}
+}
+
+.page-header {
+background-image: linear-gradient(to right, purple, coral);
+height: 100px
+}
+
+.my-div {
+background-image: linear-gradient(to bottom, red, orange);
+height: 100px;
+}
+
+.my-div2 {
+    width: 880px;
+    height: 495px;
+    background-repeat: no-repeat;
+    background-image: url(sports-balls.jpg);
+    background-position: top-center;
+}
+
+
+
+
